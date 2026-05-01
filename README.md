@@ -1,33 +1,27 @@
 # Weather Dashboard
+A weather dashboard built with React + TypeScript + Vite
 
-基于 React + TypeScript + Vite 的天气仪表盘
+## Features
+- City search
+- Current weather display (temperature, humidity, wind speed, weather icon)
+- 5-day weather forecast
+- Recent search history (up to 5 records)
+- Celsius / Fahrenheit temperature unit toggle
 
-## 功能
-
-- 城市搜索
-- 当前天气显示（温度、湿度、风速、天气图标）
-- 5天天气预报
-- 最近搜索记录（最多5条）
-- 摄氏度/华氏度切换
-
-## 安装
-
+## Installation
 ```bash
 npm install
 ```
 
-## 运行
-
+## Run
 ```bash
 npm run dev
 ```
 
-## 构建
-
+## Build
 ```bash
 npm run build
 ```
 
-## 数据源
-
-使用 Open-Meteo API（免费，无需 API Key）
+## Data Source
+Powered by Open-Meteo API (free of charge, no API Key required)
